@@ -1,0 +1,29 @@
+
+SonoraPlayer/
+│
+├── .github/
+│   └── workflows/
+│       └── android.yml
+│
+├── app/
+│   ├── build.gradle.kts
+│   │
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           │
+│           ├── java/
+│           │   └── com/
+│           │       └── nikhildcrypto/
+│           │           └── sonoraplayer/
+│           │               ├── MainActivity.kt
+│           │               └── PlaybackService.kt
+│           │
+│           └── res/
+│               └── values/
+│                   └── styles.xml
+│
+├── build.gradle.kts
+├── gradle.properties
+├── settings.gradle.kts
+└── README.md
